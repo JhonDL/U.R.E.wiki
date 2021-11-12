@@ -1,6 +1,34 @@
-#U.R.E. 1  
 
 ## Welcome to the U.R.E,Universal Robotics Educacion project wiki!  
 
-This is a robotics project focused on making a cheap, fully customizable robot for educational purposes. 
+This is a robotics project focused on making a cheap, fully customizable mobile manipulator robot for educational purposes. 
 
+***
+
+Parts List: 
+
+3 x Stepper motors nema17 
+3 x Nema driver A4988
+1 x ffpga alhambra II
+1 x 12-24v power supply (it should work better with 36v power supply)
+
+***
+
+Design historic:
+
+# The gripper
+
+!(v1)[]
+Diseño inicial, los dedos no eran paralelogramos y los engranajes solo encajan torciendolos ligeramente hacia un lado. 
+
+!(v2)[]
+Los dedos son paralelogramos y se ha reforzado algunas partes fragiles. 
+
+***
+
+# The Arm 
+
+Basado en un MeArm o brazo paletizador, utiliza los paralelogramos para mantener el peso de los nemas cerca de la base y mantener bajo el numero de articulaciones facilitando los calculos para el movimiento, los costes y reduciendo el peso general. 
+
+
+ 
