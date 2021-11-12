@@ -18,10 +18,10 @@ Design historic:
 
 # The gripper
 
-![https://github.com/JhonDL/U.R.E/blob/main/bitacora/pinza-v2.png](v1)
+![https://github.com/JhonDL/U.R.E/blob/main/bitacora/pinza-v1.png](v1)
 Diseño inicial, los dedos no eran paralelogramos y los engranajes solo encajan torciendolos ligeramente hacia un lado. 
 
-![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/pinza-v2.png)
+![https://github.com/JhonDL/U.R.E/blob/main/bitacora/pinza-v2.png](v2)
 Los dedos son paralelogramos y se ha reforzado algunas partes fragiles. 
 
 ***
