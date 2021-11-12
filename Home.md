@@ -18,6 +18,8 @@ Design historic:
 
 # The gripper
 
+Pinza basada en paralelogramos
+
 ![v1](https://github.com/JhonDL/U.R.E/blob/main/bitacora/pinza-v1.png)
 Diseño inicial, los dedos no eran paralelogramos y los engranajes solo encajan torciendolos ligeramente hacia un lado. 
 
