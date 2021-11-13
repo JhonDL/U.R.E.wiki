@@ -33,4 +33,6 @@ Los dedos son paralelogramos y se ha reforzado algunas partes fragiles.
 Basado en un MeArm o brazo paletizador, utiliza los paralelogramos para mantener el peso de los nemas cerca de la base y mantener bajo el numero de articulaciones facilitando los calculos para el movimiento, los costes y reduciendo el peso general. 
 
 
- 
+ # Stepper coupler
+
+![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/Stepper coupling.png)
