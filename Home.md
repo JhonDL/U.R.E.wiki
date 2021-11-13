@@ -35,4 +35,6 @@ Basado en un MeArm o brazo paletizador, utiliza los paralelogramos para mantener
 
  # Stepper coupler
 
-![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/Stepper coupling.png)
+![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/Stepper-coupling.png)
+
+El collar del eje del nema, entra a presion en la pieza. Asi evitamos que se salga o que resbale facilmente
