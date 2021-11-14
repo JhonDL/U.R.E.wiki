@@ -31,9 +31,11 @@ Los dedos son paralelogramos y se ha reforzado algunas partes fragiles.
 Añadimos engranaje planetario entre el engranaje planetario y el servo, asi aprovechamos que el movimiento de la pinza es un recorrido pequeño y no es necesario que sea rapido pero si un poco mas fuerte. 
 
 ![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/engranaje-planetario-1-1.png)
-
+![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/engranaje-planetario-1-2.png)
+![](https://github.com/JhonDL/U.R.E/blob/main/bitacora/engranaje-planetario-1-3.png)
 ratio 4:1 
 
+La primera version cuesta demasiado girarla, agrandamos por 0.05 y 0.1 el engranaje del ring exterior. 
 
 
 ***
